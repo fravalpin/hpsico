@@ -1,14 +1,9 @@
 import React from 'react'
-import { Row, Col, Form, Button, Container } from 'react-bootstrap'
+import { Row, Col, Button, Container } from 'react-bootstrap'
 import { motion } from 'framer-motion'
-import { FaWhatsapp, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaLaptop, FaPaperPlane } from 'react-icons/fa'
+import { FaWhatsapp, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaLaptop } from 'react-icons/fa'
 
 const Contact = () => {
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    alert("Gracias por tu mensaje. Esta funcionalidad estaría conectada a un servicio de email.");
-  };
-
   return (
     <section id="contacto" className="py-5 bg-light">
       <Container>
@@ -27,13 +22,13 @@ const Contact = () => {
         </motion.div>
 
         <Row className="justify-content-center">
-          <Col lg={5} className="mb-5 mb-lg-0">
+          <Col lg={8}>
             <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
               viewport={{ once: true }}
-              className="bg-white p-4 rounded-3 shadow-sm h-100"
+              className="bg-white p-4 p-md-5 rounded-3 shadow-sm h-100"
             >
               <h4 className="fw-bold text-primary mb-4">Información de contacto</h4>
               
@@ -78,44 +73,6 @@ const Contact = () => {
                   Contactar por WhatsApp
                 </Button>
               </div>
-            </motion.div>
-          </Col>
-
-          <Col lg={7}>
-            <motion.div
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              viewport={{ once: true }}
-              className="bg-white p-4 p-md-5 rounded-3 shadow-sm h-100 border-top border-4 border-primary"
-            >
-              <h4 className="fw-bold text-primary mb-4">Envíame un mensaje</h4>
-              <Form onSubmit={handleSubmit}>
-                <Row>
-                  <Col md={6}>
-                    <Form.Group className="mb-3" controlId="formName">
-                      <Form.Label>Nombre</Form.Label>
-                      <Form.Control type="text" placeholder="Tu nombre" required className="bg-light border-0 py-2" />
-                    </Form.Group>
-                  </Col>
-                  <Col md={6}>
-                    <Form.Group className="mb-3" controlId="formEmail">
-                      <Form.Label>Email</Form.Label>
-                      <Form.Control type="email" placeholder="tucorreo@ejemplo.com" required className="bg-light border-0 py-2" />
-                    </Form.Group>
-                  </Col>
-                </Row>
-                
-                <Form.Group className="mb-4" controlId="formMessage">
-                  <Form.Label>Mensaje</Form.Label>
-                  <Form.Control as="textarea" rows={5} placeholder="Cuéntame brevemente qué necesitas..." required className="bg-light border-0 py-2" />
-                </Form.Group>
-                
-                <Button variant="primary" type="submit" size="lg" className="w-100 d-flex align-items-center justify-content-center gap-2">
-                  <FaPaperPlane size={16} />
-                  Enviar Mensaje
-                </Button>
-              </Form>
             </motion.div>
           </Col>
         </Row>
