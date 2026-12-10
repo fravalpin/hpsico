@@ -37,13 +37,13 @@ const Contact = () => {
                   <div className="bg-light p-2 rounded-circle text-primary me-3">
                     <FaEnvelope />
                   </div>
-                  <a href="mailto:anaherrerapsicologia@gmail.com" className="text-decoration-none text-body">anaherrerapsicologia@gmail.com</a>
+                  <a href="mailto:anaherrerapsicologia@gmail.com" className="text-decoration-none text-body" data-umami-event="email">anaherrerapsicologia@gmail.com</a>
                 </li>
                 <li className="mb-3 d-flex align-items-center">
                   <div className="bg-light p-2 rounded-circle text-primary me-3">
                     <FaPhoneAlt />
                   </div>
-                  <a href="tel:+34623755502" className="text-decoration-none text-body">623 755 502</a>
+                  <a href="tel:+34623755502" className="text-decoration-none text-body" data-umami-event="telefono">623 755 502</a>
                 </li>
                 <li className="mb-3 d-flex align-items-center">
                   <div className="bg-light p-2 rounded-circle text-primary me-3">
@@ -68,6 +68,7 @@ const Contact = () => {
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="d-flex align-items-center justify-content-center gap-2 py-2"
+                  data-umami-event="whatsapp-contacto"
                 >
                   <FaWhatsapp size={20} />
                   Contactar por WhatsApp

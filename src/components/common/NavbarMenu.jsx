@@ -93,6 +93,7 @@ const NavbarMenu = () => {
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="btn btn-primary btn-sm rounded-pill px-4"
+                data-umami-event="pedir-cita-navbar"
               >
                 Pedir Cita
               </a>
