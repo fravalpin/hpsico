@@ -93,7 +93,7 @@ const Services = () => {
               <h4 className="fw-bold text-primary mb-2">Modalidades Flexibles</h4>
               <p className="mb-0 text-muted">
                 Sesiones <strong>presenciales</strong> en consulta u <strong>online</strong> para tu comodidad. 
-                También valoro intervenciones a domicilio en la zona del Baixo Miño.
+                También valoro intervenciones a domicilio en O Rosal, A Guarda y toda la zona del Baixo Miño.
               </p>
             </Col>
             <Col md={4} className="text-md-end mt-3 mt-md-0">
