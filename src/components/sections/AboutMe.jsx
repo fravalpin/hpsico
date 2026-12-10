@@ -52,7 +52,7 @@ const AboutMe = () => {
                 <h3 className="h2 mb-4">Hola, soy Ana.</h3>
                 
                 <p className="lead text-muted mb-4">
-                  Acompaño a personas que buscan reencontrar el equilibrio y gestionar sus emociones de forma saludable. Atiendo de forma presencial en O Rosal y en toda la zona del Baixo Miño (A Guarda, Tomiño…), y también online.
+                  Acompaño a personas que buscan reencontrar el equilibrio y gestionar sus emociones de forma saludable.
                 </p>
 
                 <div className="text-body-secondary mb-4">
