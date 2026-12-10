@@ -49,7 +49,7 @@ const Contact = () => {
                   <div className="bg-light p-2 rounded-circle text-primary me-3">
                     <FaMapMarkerAlt />
                   </div>
-                  <span>O Rosal (Pontevedra)</span>
+                  <span>Consulta en O Rosal y A Guarda (Pontevedra)</span>
                 </li>
                 <li className="mb-0 d-flex align-items-center">
                    <div className="bg-light p-2 rounded-circle text-primary me-3">

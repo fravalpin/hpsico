@@ -44,11 +44,11 @@ const Hero = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
             >
               <h1 className="display-4 fw-bold mb-3">
-                Tu espacio de <span style={{ color: 'var(--primary-color)' }}>calma</span> y <span style={{ color: 'var(--accent-color)' }}>crecimiento</span>
+                Psicóloga en <span style={{ color: 'var(--primary-color)' }}>O Rosal</span> y <span style={{ color: 'var(--accent-color)' }}>A Guarda</span>
               </h1>
               
               <p className="lead mb-4 text-muted">
-                Soy Ana, psicóloga general sanitaria. Te acompaño a reencontrar el equilibrio y gestionar tus emociones en un entorno seguro y sin juicios.
+                Soy Ana, psicóloga general sanitaria en O Rosal y A Guarda (Pontevedra). Tu espacio de calma y crecimiento: te acompaño a reencontrar el equilibrio y gestionar tus emociones en un entorno seguro y sin juicios.
               </p>
 
               <div className="d-flex gap-3 flex-wrap">
