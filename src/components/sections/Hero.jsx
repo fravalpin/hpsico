@@ -58,6 +58,7 @@ const Hero = () => {
                     href="#contacto" 
                     size="lg" 
                     className="rounded-pill px-4 shadow-sm"
+                    data-umami-event="reserva-cita-hero"
                   >
                     Reserva tu cita
                   </Button>
@@ -71,6 +72,7 @@ const Hero = () => {
                     rel="noopener noreferrer"
                     size="lg" 
                     className="rounded-pill px-4 d-flex align-items-center gap-2"
+                    data-umami-event="whatsapp-hero"
                   >
                     <FaWhatsapp />
                     Escríbeme

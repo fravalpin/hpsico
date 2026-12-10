@@ -33,6 +33,7 @@ const ScrollToTop = () => {
         target="_blank"
         rel="noopener noreferrer"
         className="fixed-button whatsapp-button"
+        data-umami-event="whatsapp-flotante"
         initial={{ scale: 0 }}
         animate={{ scale: 1 }}
         whileHover={{ scale: 1.1 }}
